@@ -1,0 +1,240 @@
+{
+  "root": {
+    "id": "root",
+    "label": "Frontend Development",
+    "description": "The foundation of modern web applications. Frontend development encompasses everything users see and interact with in a web browser. It involves creating intuitive, responsive, and performant user interfaces that provide excellent user experiences across different devices and platforms.",
+    "summary": "Core concepts and technologies for building user interfaces",
+    "category": "root",
+    "children": [
+      {
+        "id": "html",
+        "label": "HTML",
+        "description": "HyperText Markup Language - the standard markup language for creating web pages. HTML provides the structure and content of web pages. It defines elements like headings, paragraphs, links, images, and forms that browsers render into visible web pages.",
+        "summary": "Structure and semantics of web content",
+        "category": "markup",
+        "children": [
+          {
+            "id": "html-semantics",
+            "label": "Semantic HTML",
+            "description": "Using HTML elements that convey meaning and structure. Semantic HTML improves accessibility, SEO, and code maintainability. Examples include <header>, <nav>, <main>, <article>, <section>, and <footer> elements.",
+            "summary": "Meaningful HTML elements",
+            "category": "concept"
+          },
+          {
+            "id": "html-forms",
+            "label": "Forms & Inputs",
+            "description": "HTML forms allow users to submit data. Includes input types, validation, and form handling. Modern forms support various input types like email, date, number, and include built-in validation attributes.",
+            "summary": "User input and data collection",
+            "category": "feature"
+          },
+          {
+            "id": "html-accessibility",
+            "label": "Accessibility",
+            "description": "Making web content accessible to all users, including those with disabilities. Involves proper use of ARIA attributes, alt text, keyboard navigation, and semantic HTML.",
+            "summary": "Inclusive web design",
+            "category": "concept"
+          }
+        ]
+      },
+      {
+        "id": "css",
+        "label": "CSS",
+        "description": "Cascading Style Sheets - used for styling and layout of web pages. CSS controls the visual presentation of HTML elements. It allows developers to create beautiful, responsive designs with colors, typography, spacing, animations, and complex layouts.",
+        "summary": "Styling and visual design",
+        "category": "styling",
+        "children": [
+          {
+            "id": "css-layout",
+            "label": "Layout Systems",
+            "description": "CSS layout techniques including Flexbox, Grid, and traditional positioning. Essential for creating responsive designs that work across different screen sizes. These modern layout systems have revolutionized how we structure web pages.",
+            "summary": "Flexbox, Grid, and positioning",
+            "category": "concept",
+            "children": [
+              {
+                "id": "flexbox",
+                "label": "Flexbox",
+                "description": "One-dimensional layout method for arranging items in rows or columns. Perfect for component layouts, navigation bars, and centering content. Flexbox makes it easy to create flexible and responsive layouts.",
+                "summary": "One-dimensional layouts",
+                "category": "technique"
+              },
+              {
+                "id": "grid",
+                "label": "CSS Grid",
+                "description": "Two-dimensional layout system for creating complex grid-based designs. Ideal for page layouts, card grids, and complex responsive designs. Grid provides precise control over both rows and columns.",
+                "summary": "Two-dimensional grids",
+                "category": "technique"
+              }
+            ]
+          },
+          {
+            "id": "css-animations",
+            "label": "Animations & Transitions",
+            "description": "CSS animations and transitions bring interfaces to life. Used for micro-interactions and visual feedback. Smooth animations enhance user experience and make interfaces feel more polished and professional.",
+            "summary": "Motion and visual effects",
+            "category": "feature"
+          },
+          {
+            "id": "css-preprocessors",
+            "label": "Preprocessors",
+            "description": "Tools like Sass, Less, and PostCSS that extend CSS with variables, nesting, mixins, and functions. They make CSS more maintainable and powerful, allowing for better code organization and reusability.",
+            "summary": "Sass, Less, PostCSS",
+            "category": "tool"
+          }
+        ]
+      },
+      {
+        "id": "javascript",
+        "label": "JavaScript",
+        "description": "The programming language of the web. JavaScript enables interactive and dynamic web applications. It runs in browsers and on servers (Node.js), making it one of the most versatile programming languages in the world.",
+        "summary": "Programming and interactivity",
+        "category": "language",
+        "children": [
+          {
+            "id": "js-fundamentals",
+            "label": "Fundamentals",
+            "description": "Core JavaScript concepts: variables, functions, objects, arrays, and control flow. The building blocks of JavaScript programming. Understanding these fundamentals is essential for any frontend developer.",
+            "summary": "Variables, functions, objects",
+            "category": "concept",
+            "children": [
+              {
+                "id": "js-es6",
+                "label": "ES6+ Features",
+                "description": "Modern JavaScript features including arrow functions, destructuring, async/await, and modules. These features make JavaScript more expressive and easier to work with, improving code quality and developer experience.",
+                "summary": "Modern JavaScript syntax",
+                "category": "feature"
+              },
+              {
+                "id": "js-closures",
+                "label": "Closures & Scope",
+                "description": "Understanding variable scope, closures, and how JavaScript handles variable access. These concepts are crucial for writing correct and efficient JavaScript code.",
+                "summary": "Variable scope and closures",
+                "category": "concept"
+              }
+            ]
+          },
+          {
+            "id": "js-dom",
+            "label": "DOM Manipulation",
+            "description": "Interacting with the Document Object Model to dynamically update page content and respond to user events. Essential for creating interactive web applications that respond to user actions.",
+            "summary": "Dynamic page updates",
+            "category": "concept"
+          },
+          {
+            "id": "js-async",
+            "label": "Asynchronous Programming",
+            "description": "Handling asynchronous operations with Promises, async/await, and callbacks. Critical for working with APIs, timers, and other asynchronous operations in modern web applications.",
+            "summary": "Promises, async/await",
+            "category": "concept"
+          },
+          {
+            "id": "js-frameworks",
+            "label": "Frameworks & Libraries",
+            "description": "JavaScript frameworks and libraries that simplify development and provide structure for applications. These tools help developers build complex applications more efficiently and maintainably.",
+            "summary": "React, Vue, Angular, etc.",
+            "category": "tool",
+            "children": [
+              {
+                "id": "react",
+                "label": "React",
+                "description": "A JavaScript library for building user interfaces. React uses a component-based architecture and virtual DOM. It's one of the most popular frontend libraries, known for its declarative syntax and ecosystem.",
+                "summary": "Component-based UI library",
+                "category": "framework",
+                "children": [
+                  {
+                    "id": "react-hooks",
+                    "label": "Hooks",
+                    "description": "React Hooks allow you to use state and other React features in functional components. Hooks like useState, useEffect, and useContext simplify component logic and make code more reusable.",
+                    "summary": "useState, useEffect, etc.",
+                    "category": "feature"
+                  },
+                  {
+                    "id": "react-state",
+                    "label": "State Management",
+                    "description": "Managing application state in React applications, including local state and global state solutions like Redux, Zustand, or Context API. Effective state management is crucial for complex applications.",
+                    "summary": "Component and app state",
+                    "category": "concept"
+                  },
+                  {
+                    "id": "react-routing",
+                    "label": "Routing",
+                    "description": "Client-side routing with libraries like React Router. Enables single-page applications with multiple views and navigation without page reloads.",
+                    "summary": "React Router, navigation",
+                    "category": "feature"
+                  }
+                ]
+              },
+              {
+                "id": "vue",
+                "label": "Vue.js",
+                "description": "A progressive JavaScript framework for building user interfaces. Known for its simplicity and flexibility. Vue provides an approachable learning curve and excellent documentation.",
+                "summary": "Progressive framework",
+                "category": "framework"
+              },
+              {
+                "id": "angular",
+                "label": "Angular",
+                "description": "A comprehensive framework for building large-scale applications. Angular provides a complete solution with routing, state management, and testing tools built-in.",
+                "summary": "Full-featured framework",
+                "category": "framework"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tools",
+        "label": "Development Tools",
+        "description": "Essential tools and technologies that enhance the development workflow and improve code quality. These tools help developers write better code, debug issues, and deploy applications efficiently.",
+        "summary": "Build tools, package managers, etc.",
+        "category": "tool",
+        "children": [
+          {
+            "id": "build-tools",
+            "label": "Build Tools",
+            "description": "Tools like Vite, Webpack, and Parcel that bundle and optimize code for production. They handle transpilation, minification, and code splitting to create efficient production builds.",
+            "summary": "Vite, Webpack, Parcel",
+            "category": "tool"
+          },
+          {
+            "id": "version-control",
+            "label": "Version Control",
+            "description": "Git and GitHub for tracking changes, collaborating, and managing code versions. Version control is essential for team collaboration and maintaining code history.",
+            "summary": "Git, GitHub workflows",
+            "category": "tool"
+          },
+          {
+            "id": "package-managers",
+            "label": "Package Managers",
+            "description": "npm, yarn, and pnpm for managing project dependencies. These tools help install, update, and manage JavaScript packages and their dependencies.",
+            "summary": "npm, yarn, pnpm",
+            "category": "tool"
+          }
+        ]
+      },
+      {
+        "id": "testing",
+        "label": "Testing",
+        "description": "Writing and running tests to ensure code quality and prevent bugs. Testing is crucial for maintaining reliable applications and enabling confident refactoring.",
+        "summary": "Unit, integration, and E2E testing",
+        "category": "concept",
+        "children": [
+          {
+            "id": "testing-frameworks",
+            "label": "Testing Frameworks",
+            "description": "Tools like Jest, Vitest, and Mocha for writing and running tests. These frameworks provide assertion libraries, mocking capabilities, and test runners.",
+            "summary": "Jest, Vitest, Mocha",
+            "category": "tool"
+          },
+          {
+            "id": "testing-libraries",
+            "label": "Testing Libraries",
+            "description": "Libraries like React Testing Library and Cypress for testing React components and end-to-end scenarios. These tools help write tests that focus on user behavior.",
+            "summary": "React Testing Library, Cypress",
+            "category": "tool"
+          }
+        ]
+      }
+    ]
+  }
+}
+
